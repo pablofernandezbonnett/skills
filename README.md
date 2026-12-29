@@ -104,8 +104,7 @@ Use $appsec-review to review this backend and mobile flow for OWASP-aligned risk
 ## Validation
 
 Run `python3 scripts/validate_skills.py` to check required frontmatter fields
-and local Markdown links. The same check runs in GitHub Actions on pushes and
-pull requests.
+and local Markdown links.
 
 ## Repository Rule
 
